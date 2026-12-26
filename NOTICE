@@ -1,0 +1,16 @@
+NOTICE
+
+This repository contains a Chinese songwriting skill adapted from the
+lyric-writing-skills project by Terry Jia:
+https://github.com/jtydhr88/lyric-writing-skills
+
+The upstream project is distributed under the MIT License. Its copyright
+notice and license terms are preserved in this repository's LICENSE file.
+
+This adaptation condenses and reorganizes general methods concerning lyric
+workflow, song intent, concrete imagery, narrative perspective, Mandarin
+prosody, rhyme, and AI-lyric review for Chinese short-song production.
+
+No complete copyrighted song lyrics or long excerpts from third-party books
+are included in this adaptation. Any third-party quotations, if added in the
+future, must be short, attributed, and separately reviewed for rights.
